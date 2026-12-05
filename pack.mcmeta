@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "Tiered 翻译修复",
+        "min_format": 97,
+        "max_format": 999
+    }
+}
